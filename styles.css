@@ -339,3 +339,72 @@
     width:180px;
   }
 }
+
+
+/* Launch offer */
+.pricing .section-head .launch-proof { color: var(--gold2); font-size: 14px; font-weight: 700; }
+.price-card .regular-price { color: var(--muted); font-size: 13px; }
+.launch-price small { display: block; margin: 0 0 5px; color: var(--gold2); font-weight: 700; }
+.launch-price strong { font-weight: 400; }
+.launch-price .payment-note {
+  display: block;
+  margin-top: 8px;
+  font: 400 13px/1.45 Montserrat, Arial, sans-serif;
+  color: var(--text);
+}
+.secure-purchase { display: block; }
+.price-card > .secure-purchase { margin: 8px 0 0; color: var(--text); }
+.launch-guarantee { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 24px; margin-top: 24px; font-size: 14px; }
+.launch-guarantee p { margin: 0; }
+.launch-guarantee p:first-child { color: var(--gold2); font-weight: 700; }
+#nutrition-system { padding-block: clamp(2rem, 6vw, 3.5rem); }
+#nutrition-system .bf-nutrition-card { max-width: 960px; padding: clamp(1.25rem, 4vw, 2rem); border-color: var(--line); }
+#nutrition-system h2 { font-size: clamp(2rem, 5vw, 3rem); }
+.nutrition-link { color: var(--gold2); font-size: 14px; font-weight: 700; }
+.nutrition-link:hover { text-decoration: underline; }
+
+.cookie-banner {
+  position: fixed;
+  inset: auto 0 0;
+  z-index: 9999;
+  padding: 8px 12px max(8px, env(safe-area-inset-bottom));
+  border-top: 1px solid var(--line);
+  background: #141414;
+  color: var(--text);
+  box-shadow: 0 -6px 24px #0006;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.cookie-banner[hidden] { display: none; }
+.cookie-info strong { display: block; color: var(--gold2); font-size: 14px; }
+.cookie-info p { margin: 0; font-size: 12px; line-height: 1.35; }
+.cookie-links { display: flex; flex-wrap: wrap; gap: 0 12px; font-size: 12px; }
+.cookie-links a { text-decoration: underline; }
+.cookie-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.cookie-actions button, #cookie-settings {
+  border: 1px solid var(--gold2);
+  border-radius: 6px;
+  background: var(--gold2);
+  color: var(--black);
+  font-weight: 700;
+  cursor: pointer;
+}
+.cookie-actions button { min-height: 44px; padding: 4px 8px; font-size: 12px; }
+.cookie-actions .reject { background: transparent; border-color: #777; color: var(--text); }
+#cookie-settings { position: fixed; left: 12px; bottom: 12px; z-index: 9998; padding: 8px 12px; font-size: 12px; }
+@media (min-width: 768px) {
+  .cookie-banner { flex-direction: row; align-items: center; justify-content: center; gap: 24px; }
+  .cookie-actions { grid-template-columns: repeat(2, auto); }
+  .cookie-actions button { padding-inline: 16px; }
+}
+@media (max-width: 767px) {
+  .hero { min-height: 0; align-items: flex-start; padding: 76px 0 36px; }
+  .hero-content { padding-top: 0; }
+  .hero .eyebrow { margin: 0; font-size: 10px; letter-spacing: 1.3px; }
+  .hero h1 { font-size: clamp(38px, 11vw, 57px); }
+  .hero .lead { font-size: 13px; line-height: 1.45; margin: 8px 0 0; }
+  .hero .actions { flex-direction: column; gap: 8px; margin: 14px 0 22px; }
+  .hero .actions .button { min-height: 46px; }
+  .launch-guarantee { flex-direction: column; }
+}
