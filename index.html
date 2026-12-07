@@ -465,6 +465,12 @@
 
   function savePreference(value) {
     localStorage.setItem(key, value);
+    if (value === "rejected" && window.barbozaTrackingLoaded) {
+      window["ga-disable-G-6C10W92WP1"] = true;
+      if (typeof window.fbq === "function") window.fbq("consent", "revoke");
+      window.location.reload();
+      return;
+    }
     banner.hidden = true;
     settings.hidden = false;
     if (value === "accepted") {
